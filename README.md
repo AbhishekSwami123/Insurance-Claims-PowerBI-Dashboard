@@ -14,17 +14,6 @@ An interactive Power BI dashboard built to analyze insurance claims data, monito
 
 ---
 
-## Dashboard Preview
-<!-- Replace the file paths below with the exact names of your screenshots in your repo -->
-### Executive Summary
-![Executive Summary](images/executive_summary.png)
-
-### Claims Breakdown & Trends
-![Claims Breakdown](images/claims_breakdown.png)
-
-*(Optional: Add a link to a short walkthrough video or GIF here)*
-
----
 
 ## Key Metrics (KPIs) Tracked
 * **Total Claims:** `[e.g., 12,450]`
