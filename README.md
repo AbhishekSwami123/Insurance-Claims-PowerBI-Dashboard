@@ -6,6 +6,17 @@ An interactive Power BI dashboard built to analyze insurance claims data, monito
 
 ---
 
+## Dashboard Screenshots
+
+### Overview
+![Overview page](Screenshot%202026-12-24%20205823.png)
+
+### Claims
+![Claims page](Screenshot%202026-12-24%20205800.png)
+
+### Policy Details
+![Policy Details page](Screenshot%202026-12-24%20205729.png)
+
 ## Key Business Questions Answered
 * What is the total claim volume, total claimed amount, and overall approval/rejection rate?
 * Which policy types, regions, or claim categories drive the highest claim payouts?
